@@ -1,0 +1,53 @@
+/* =====================================================
+   THE FUTURE ACADEMY SINJHORO — ANIMATIONS
+   ===================================================== */
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+}
+
+/* ============ PRELOADER ============ */
+@keyframes spin{to{transform:rotate(360deg);}}
+
+/* ============ FADE UP (hero content) ============ */
+.hero-badge{animation:fadeUp 0.8s ease both;}
+.hero h1{animation:fadeUp 0.9s ease 0.1s both;}
+.hero-sub{animation:fadeUp 0.9s ease 0.2s both;}
+.hero-desc{animation:fadeUp 0.9s ease 0.3s both;}
+.hero-ctas{animation:fadeUp 0.9s ease 0.4s both;}
+.hero-scroll{animation:fadeUp 1s ease 0.6s both;}
+.page-hero-content > *{animation:fadeUp 0.8s ease both;}
+@keyframes fadeUp{from{opacity:0; transform:translateY(28px);} to{opacity:1; transform:translateY(0);}}
+
+/* ============ PULSE (live badge / whatsapp) ============ */
+.hero-badge .dot{animation:pulse 1.8s infinite;}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,0.5);}70%{box-shadow:0 0 0 8px rgba(34,197,94,0);}100%{box-shadow:0 0 0 0 rgba(34,197,94,0);}}
+.wa-float{animation:waPulse 2.4s infinite;}
+@keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,0.5);}70%{box-shadow:0 0 0 14px rgba(37,211,102,0);}100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}}
+
+/* ============ FLOATING ICONS (hero particles) ============ */
+.float-icon{position:absolute; color:rgba(251,191,36,0.35); animation:floaty 8s ease-in-out infinite;}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0deg);} 50%{transform:translateY(-24px) rotate(8deg);}}
+
+/* ============ SCROLL INDICATOR ============ */
+.scroll-mouse::before{content:''; position:absolute; top:6px; left:50%; transform:translateX(-50%); width:4px; height:8px; background:var(--gold); border-radius:2px; animation:scrollDot 1.6s infinite;}
+@keyframes scrollDot{0%{opacity:1; top:6px;} 100%{opacity:0; top:20px;}}
+
+/* ============ MARQUEE ============ */
+.marquee-track{animation:marquee 26s linear infinite;}
+@keyframes marquee{from{transform:translateX(0);} to{transform:translateX(-50%);}}
+
+/* ============ SCROLL REVEAL ============ */
+.reveal{opacity:0; transform:translateY(36px); transition:opacity 0.8s cubic-bezier(.2,.7,.2,1), transform 0.8s cubic-bezier(.2,.7,.2,1);}
+.reveal.in{opacity:1; transform:translateY(0);}
+.reveal-delay-1{transition-delay:0.1s;} .reveal-delay-2{transition-delay:0.2s;} .reveal-delay-3{transition-delay:0.3s;} .reveal-delay-4{transition-delay:0.4s;}
+
+/* ============ BUTTON RIPPLE ============ */
+.btn .ripple{position:absolute; border-radius:50%; background:rgba(255,255,255,0.5); transform:scale(0); animation:rippleAnim 0.6s linear;}
+@keyframes rippleAnim{to{transform:scale(4); opacity:0;}}
+
+/* ============ MAGNETIC HOVER (buttons / cards lift) ============ */
+.btn, .why-card, .fac-card, .tier-card, .mv-card, .teacher-card, .value-item .val-icon, .subject-chip, .proc-step{
+  will-change:transform;
+}

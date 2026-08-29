@@ -1,0 +1,70 @@
+/* =====================================================
+   THE FUTURE ACADEMY SINJHORO — RESPONSIVE RULES
+   ===================================================== */
+
+@media(max-width:980px){
+  .hero-light-grid{grid-template-columns:1fr; gap:40px;}
+  .mission-vision{grid-template-columns:1fr;}
+  .hero-photo-frame img{height:320px;}
+  .icon-strip{grid-template-columns:repeat(3,1fr);}
+  .feature-strip-grid{grid-template-columns:repeat(2,1fr);}
+  .process-steps{justify-content:center;}
+  .proc-arrow{display:none;}
+  .grade-grid{grid-template-columns:repeat(3,1fr);}
+  .orbit-wrap{width:400px; height:400px; --orbit-radius:165px;}
+  .orbit-item{width:64px; height:64px; margin:-32px 0 0 -32px;}
+  .orbit-sun{width:110px; height:110px;}
+  .about-grid{grid-template-columns:1fr; gap:50px;}
+  .medallion-frame img{height:360px;}
+  .why-grid, .fac-grid{grid-template-columns:repeat(2,1fr);}
+  .tree-grid{grid-template-columns:repeat(3,1fr); row-gap:40px;}
+  .tree-branch-h{max-width:600px;}
+  .flip-steps{grid-template-columns:1fr; max-width:420px; margin:0 auto;}
+  .academics-tiers{grid-template-columns:1fr; gap:20px;}
+  .subject-grid{grid-template-columns:repeat(2,1fr);}
+  .method-grid{grid-template-columns:1fr;}
+  .teacher-grid{grid-template-columns:repeat(2,1fr);}
+  .adm-process{grid-template-columns:repeat(2,1fr);}
+  .adm-details{grid-template-columns:1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats-grid{grid-template-columns:repeat(2,1fr); row-gap:36px;}
+  .values-strip{grid-template-columns:repeat(2,1fr); row-gap:30px;}
+  .timeline-line{left:24px;}
+  .tl-row, .tl-row:nth-child(even){grid-template-columns:1fr; direction:ltr; padding-left:56px; position:relative;}
+  .tl-row:nth-child(even) .tl-card{grid-column:1;}
+  .tl-dot{position:absolute; left:16px; top:6px; margin:0;}
+  .principal, .principal-feature{flex-direction:column; text-align:center;}
+}
+
+@media(max-width:768px){
+  .nav-links{position:fixed; top:0; right:-100%; width:78%; max-width:320px; height:100vh; background:var(--brown);
+    flex-direction:column; align-items:flex-start; padding:100px 30px; gap:26px; transition:right 0.4s ease; z-index:999;}
+  .nav-links.open{right:0;}
+  .nav-links a{color:var(--white) !important;}
+  .nav-toggle{display:block; z-index:1001;}
+  .t-arrow{display:none;}
+  .masonry{columns:2;}
+  .cta-inner{flex-direction:column; align-items:flex-start; text-align:left;}
+}
+
+@media(max-width:560px){
+  .why-grid, .fac-grid, .form-row, .subject-grid, .teacher-grid{grid-template-columns:1fr;}
+  .tree-grid{grid-template-columns:repeat(2,1fr);}
+  .tree-branch-h{max-width:260px;}
+  .footer-grid{grid-template-columns:1fr;}
+  .stats-grid{grid-template-columns:1fr 1fr;}
+  .values-strip{grid-template-columns:1fr;}
+  .adm-process{grid-template-columns:1fr;}
+  .adm-banner{flex-direction:column; align-items:flex-start;}
+  .masonry{columns:1;}
+  .page-hero{padding:40px 0 40px; min-height:34vh;}
+  .icon-strip{grid-template-columns:repeat(2,1fr);}
+  .feature-strip-grid{grid-template-columns:1fr;}
+  .grade-grid{grid-template-columns:repeat(2,1fr);}
+  .process-steps{flex-direction:column; align-items:center;}
+  .orbit-wrap{width:290px; height:290px; --orbit-radius:112px;}
+  .orbit-item{width:48px; height:48px; margin:-24px 0 0 -24px;}
+  .orbit-sun{width:82px; height:82px;}
+  .orbit-sun span{font-size:9.5px; padding:0 8px;}
+}

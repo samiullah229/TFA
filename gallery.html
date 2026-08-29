@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery & Events — The Future Academy Sinjhoro</title>
+<meta name="description" content="Browse campus photos, student activities, and recent school events at The Future Academy Sinjhoro.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/animations.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+<div id="scrollProgress"></div>
+
+<header id="siteNav">
+  <div class="container nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/images/logo.jpg" alt="The Future Academy Sinjhoro logo">
+      <div class="brand-text"><strong>The Future Academy</strong><span>Sinjhoro</span></div>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admissions.html">Admissions</a>
+      <a href="teachers.html">Teachers</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="admissions.html" class="nav-cta">Apply Now</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<div class="quick-strip">
+  <div class="marquee-track" id="marqueeTrack">
+    <span><i class="fa-solid fa-location-dot"></i> Ward No. 4, In Front of Nari Medical Store, Sinjhoro, Sindh</span>
+    <span><i class="fa-solid fa-phone"></i> 0312-3728627 · 0319-4873972 · 0317-3113868</span>
+    <span><i class="fa-solid fa-book-open"></i> Play Group to Grade VIII</span>
+    <span><i class="fa-solid fa-circle-check"></i> Admission Open — Apply Today</span>
+    <span><i class="fa-solid fa-location-dot"></i> Ward No. 4, In Front of Nari Medical Store, Sinjhoro, Sindh</span>
+    <span><i class="fa-solid fa-phone"></i> 0312-3728627 · 0319-4873972 · 0317-3113868</span>
+    <span><i class="fa-solid fa-book-open"></i> Play Group to Grade VIII</span>
+    <span><i class="fa-solid fa-circle-check"></i> Admission Open — Apply Today</span>
+  </div>
+</div>
+
+<section class="page-hero">
+  <img class="ph-bg" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1800&q=80" alt="School gallery and events">
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>Gallery & Events</span></div>
+    <h1>Moments From Our Campus</h1>
+    <p></p>
+  </div>
+</section>
+
+
+  <!-- ==================== GALLERY SECTION ==================== -->
+<section class="gallery" id="gallery">
+
+  <div class="container">
+
+    <!-- Gallery Heading -->
+    <div class="gallery-heading reveal">
+      <span class="gallery-tag">OUR GALLERY</span>
+      <h2>Moments That <span>Inspire</span></h2>
+      <p>Explore memorable moments, activities, events, and achievements from our school.</p>
+    </div>
+
+    <!-- Gallery Filter Buttons -->
+    <div class="gallery-filters reveal">
+      <button class="g-filter active" data-filter="all">All</button>
+      <button class="g-filter" data-filter="campus">Campus</button>
+      <button class="g-filter" data-filter="events">Events</button>
+      <button class="g-filter" data-filter="students">Students</button>
+    </div>
+
+    <!-- Gallery Images -->
+    <div class="masonry reveal" id="masonryGrid">
+
+      <!-- Campus Images -->
+      <div class="g-item" data-cat="campus">
+        <img src="./Images/orbit gallery/orbit gallery/600974483_122148439370888875_4960962034963135318_n.jpg" alt="School Campus">
+        <div class="g-overlay"><span>School Campus</span></div>
+      </div>
+
+      <div class="g-item" data-cat="campus">
+        <img src="./Images/orbit gallery/orbit gallery/669337908_122163527126888875_6445540084497585968_n.jpg" alt="Classroom">
+        <div class="g-overlay"><span>Bright Classroom</span></div>
+      </div>
+
+      <div class="g-item" data-cat="campus">
+        <img src="./Images/orbit gallery/orbit gallery/670441937_122163527612888875_8628871626198741568_n.jpg" alt="School Library">
+        <div class="g-overlay"><span>Library</span></div>
+      </div>
+
+      <div class="g-item" data-cat="campus">
+        <img src="./Images/orbit gallery/orbit gallery/670441937_122163527984888875_7431490733800549188_n.jpg" alt="Science Lab">
+        <div class="g-overlay"><span>Science Lab</span></div>
+      </div>
+
+      <div class="g-item" data-cat="campus">
+        <img src="./Images/orbit gallery/orbit gallery/670546135_122163526892888875_4159904797872936166_n.jpg" alt="Computer Lab">
+        <div class="g-overlay"><span>Computer Lab</span></div>
+      </div>
+
+      <div class="g-item" data-cat="campus">
+        <img src="./Images/orbit gallery/orbit gallery/670572906_122163528206888875_6710364312041212106_n.jpg" alt="School Building">
+        <div class="g-overlay"><span>School View</span></div>
+      </div>
+
+
+      <!-- Events Images -->
+      <div class="g-item" data-cat="events">
+        <img src="./Images/orbit gallery/image 1.jpg" alt="School Event">
+        <div class="g-overlay"><span>Annual Event</span></div>
+      </div>
+
+      <div class="g-item" data-cat="events">
+        <img src="./Images/orbit gallery/culture day image 3.jpg" alt="Science Expo">
+        <div class="g-overlay"><span>Science Expo</span></div>
+      </div>
+
+      <div class="g-item" data-cat="events">
+        <img src="./Images/orbit gallery/image 5.jpg" alt="Independence Day">
+        <div class="g-overlay"><span>Independence Day</span></div>
+      </div>
+
+      <div class="g-item" data-cat="events">
+        <img src="./Images/orbit gallery/image 7.jpg" alt="Sports Day">
+        <div class="g-overlay"><span>Sports Day</span></div>
+      </div>
+
+      <div class="g-item" data-cat="events">
+        <img src="./Images/orbit gallery/image 9.jpg" alt="School Celebration">
+        <div class="g-overlay"><span>School Celebration</span></div>
+      </div>
+
+      <div class="g-item" data-cat="events">
+        <img src="./Images/orbit gallery/image 10 culture day.jpg" alt="School Program">
+        <div class="g-overlay"><span>School Program</span></div>
+      </div>
+
+
+      <!-- Students Images -->
+      <div class="g-item" data-cat="students">
+        <img src="./Images/orbit gallery/image 7.jpg" alt="Students">
+        <div class="g-overlay"><span>Our Students</span></div>
+      </div>
+
+      <div class="g-item" data-cat="students">
+        <img src="./Images/orbit gallery/orbit gallery/760610989_122175797468888875_3934150156703766270_n.jpg" alt="Students Learning">
+        <div class="g-overlay"><span>Focused Learning</span></div>
+      </div>
+
+      <div class="g-item" data-cat="students">
+        <img src="./Images/orbit gallery/orbit gallery/672068589_122163666572888875_1088597637759857165_n.jpg" alt="Student Activity">
+        <div class="g-overlay"><span>Student Activity</span></div>
+      </div>
+
+      <div class="g-item" data-cat="students">
+        <img src="./Images/orbit gallery/orbit gallery/760566703_122175797528888875_6312813657926192788_n.jpg" alt="Student Projects">
+        <div class="g-overlay"><span>Creative Projects</span></div>
+      </div>
+
+      <div class="g-item" data-cat="students">
+        <img src="./Images/orbit gallery/orbit gallery/760610989_122175797468888875_3934150156703766270_n.jpg" alt="Team Work">
+        <div class="g-overlay"><span>Team Work</span></div>
+      </div>
+
+      <div class="g-item" data-cat="students">
+        <img src="./Images/orbit gallery/image 5.jpg" alt="Students Activity">
+        <div class="g-overlay"><span>Learning Together</span></div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+  
+
+<section class="events-section" id="events">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow"><i class="fa-solid fa-calendar-star"></i> School Life</span>
+      <h2>Recent & Upcoming Events</h2>
+    </div>
+    <div class="events-timeline">
+      <div class="event-row reveal reveal-delay-1">
+        <div class="ev-dot"></div>
+        <div class="ev-card"><div><h4>Sports Day</h4><p>Annual athletics and team games for all grades.</p></div><div class="ev-when">Every Winter</div></div>
+      </div>
+      <div class="event-row reveal reveal-delay-2">
+        <div class="ev-dot"></div>
+        <div class="ev-card"><div><h4>Science Exhibition</h4><p>Students showcase hands-on science projects.</p></div><div class="ev-when">Annually</div></div>
+      </div>
+      <div class="event-row reveal reveal-delay-3">
+        <div class="ev-dot"></div>
+        <div class="ev-card"><div><h4>Annual Day</h4><p>A celebration of the year's achievements and performances.</p></div><div class="ev-when">Year-End</div></div>
+      </div>
+      <div class="event-row reveal reveal-delay-4">
+        <div class="ev-dot"></div>
+        <div class="ev-card"><div><h4>Independence Day</h4><p>Flag hoisting, tableaus, and patriotic performances.</p></div><div class="ev-when">14th August</div></div>
+      </div>
+      <div class="event-row reveal">
+        <div class="ev-dot"></div>
+        <div class="ev-card"><div><h4>Parent-Teacher Meeting</h4><p>Regular meetings to discuss each child's progress.</p></div><div class="ev-when">Every Term</div></div>
+      </div>
+      <div class="event-row reveal reveal-delay-1">
+        <div class="ev-dot"></div>
+        <div class="ev-card"><div><h4>Admission Open House</h4><p>Campus tours and registration support for new families.</p></div><div class="ev-when">Ongoing</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-banner">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <div>
+        <span class="adm-badge"><i class="fa-solid fa-circle-check"></i> Admission Open</span>
+        <h3>Be Part of Our Next Celebration</h3>
+        <p>Enroll your child and join a school full of activity and community spirit.</p>
+      </div>
+      <div class="cta-btns">
+        <a href="admissions.html" class="btn btn-primary" style="background:var(--white); color:var(--orange-deep);"><i class="fa-solid fa-graduation-cap"></i> Apply Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="feature-strip">
+  <div class="container feature-strip-grid">
+    <div class="feature-item reveal reveal-delay-1"><div class="icon-circle"><i class="fa-solid fa-shield-halved"></i></div><div><h4>Safe & Secure Environment</h4><p>Your child's safety is our priority.</p></div></div>
+    <div class="feature-item reveal reveal-delay-2"><div class="icon-circle"><i class="fa-solid fa-lightbulb"></i></div><div><h4>Smart Learning</h4><p>Modern tools for better learning.</p></div></div>
+    <div class="feature-item reveal reveal-delay-3"><div class="icon-circle"><i class="fa-solid fa-hands-holding-child"></i></div><div><h4>Activity Based Education</h4><p>Learning by doing and exploring.</p></div></div>
+    <div class="feature-item reveal reveal-delay-4"><div class="icon-circle"><i class="fa-solid fa-book-quran"></i></div><div><h4>Moral & Islamic Values</h4><p>Building strong character and values.</p></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand"><img src="assets/images/logo.jpg" alt="Logo"><div><strong>The Future Academy</strong><span>SINJHORO</span></div></div>
+        <p style="font-size:13.5px; max-width:280px;">A trusted private school committed to quality education, character building, and student development — Play Group to Grade VIII.</p>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><ul><li><a href="about.html">About Us</a></li><li><a href="academics.html">Academics</a></li><li><a href="admissions.html">Admissions</a></li><li><a href="teachers.html">Teachers</a></li></ul></div>
+      <div class="footer-col"><h4>Explore</h4><ul><li><a href="gallery.html">Gallery</a></li><li><a href="gallery.html#events">Events</a></li><li><a href="contact.html">Contact</a></li><li><a href="index.html">Home</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:03123728627"><i class="fa-solid fa-phone" style="margin-right:8px;color:var(--gold)"></i>0312-3728627</a></li><li><a href="tel:03194873972"><i class="fa-solid fa-phone" style="margin-right:8px;color:var(--gold)"></i>0319-4873972</a></li><li><a href="contact.html"><i class="fa-solid fa-location-dot" style="margin-right:8px;color:var(--gold)"></i>Ward No. 4, Sinjhoro</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 The Future Academy Sinjhoro. All rights reserved.</span><span>Learn • Grow • Succeed</span></div>
+  </div>
+</footer>
+
+
+
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/animations.js"></script>
+</body>
+</html>
